@@ -1,0 +1,19 @@
+# Python Basics
+
+## Project Links
+- [Professor's GitHub](https://github.com/freejyb)
+
+## 데이터 분석을 위한 기본 이해
+
+### 제어문(조건문, 반복문)
+- 조건문이나 반복문처럼 프로그램 명령어가 기술된 순서대로 순차 수행하는 경우
+
+#### 제어문 종류
+- **조건문(if문)** : 어떤 조건을 보고 코드를 수행  
+  - 예: `if`, `if ~ else`, `if ~ elif ~ else`
+- **반복문(for, while)** : 어떤 조건하에서 반복적으로 코드를 수행  
+
+### 예제 코드
+```python
+import this
+import this
